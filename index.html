@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Yashhops — Frontend Developer &amp; UI/UX Designer</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body class="bg-white font-sans overflow-x-hidden">
     <!-- Nav -->
     <nav
-      class="max-w-7xl mx-auto h-20 flex items-center justify-between px-6 sm:px-8 lg:px-16 bg-white sticky top-0 z-50"
+      class="max-w-7xl mx-auto h-20 flex items-center justify-between px-6 sm:px-8 lg:px-16 bg-white/90 backdrop-blur sticky top-0 z-50"
     >
       <h1 class="text-2xl sm:text-3xl font-bold">
         Yashh<span class="text-orange-500">ops</span>
@@ -37,20 +38,29 @@
           class="text-gray-700 font-medium hover:text-orange-500 transition"
           >Contact</a
         >
+        <a
+          href="./assets/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-gray-700 font-medium hover:text-orange-500 transition"
+        >
+          Resume
+        </a>
       </div>
 
       <div class="hidden md:flex items-center gap-4">
-        <button
-          class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition"
+        <a
+          href="mailto:yashhshelar.03@gmail.com?subject=Project%20Inquiry"
+          class="btn-primary bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 hover:shadow-lg hover:shadow-orange-200 transition inline-block"
         >
           Hire Me →
-        </button>
+        </a>
       </div>
 
       <!-- Mobile hamburger -->
       <button
         id="menuBtn"
-        class="md:hidden w-11 h-11 flex items-center justify-center rounded-full border border-gray-200"
+        class="md:hidden w-11 h-11 flex items-center justify-center rounded-full border border-gray-200 transition hover:border-orange-400"
         aria-label="Toggle menu"
         aria-expanded="false"
       >
@@ -110,26 +120,55 @@
           class="text-gray-700 font-medium hover:text-orange-500 transition"
           >Contact</a
         >
-        <button
-          class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition w-full"
+        <a
+          href="./assets/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="border border-gray-300 text-gray-800 px-6 py-3 rounded-full hover:bg-gray-100 transition w-full text-center"
+        >
+          Resume
+        </a>
+        <a
+          href="mailto:yashhshelar.03@gmail.com?subject=Project%20Inquiry"
+          class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition w-full text-center"
         >
           Hire Me →
-        </button>
+        </a>
       </div>
     </div>
 
     <!-- Hero -->
     <div
-      class="max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-20 px-6 sm:px-8 lg:px-16 py-12 sm:py-16 lg:py-20"
+      class="relative max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-20 px-6 sm:px-8 lg:px-16 py-12 sm:py-16 lg:py-20"
     >
-      <div class="w-full lg:w-1/2 max-w-xl text-center lg:text-left">
+      <!-- Floating decorative icons (hidden on small screens to avoid clutter) -->
+      <div
+        class="hidden lg:block float-icon absolute top-10 left-4 text-3xl opacity-70"
+        aria-hidden="true"
+      >
+        ✦
+      </div>
+      <div
+        class="hidden lg:block float-icon delay-1 absolute top-1/3 left-24 text-2xl opacity-60"
+        aria-hidden="true"
+      >
+        🖌️
+      </div>
+      <div
+        class="hidden lg:block float-icon delay-2 absolute bottom-16 left-10 text-2xl opacity-60"
+        aria-hidden="true"
+      >
+        { }
+      </div>
+
+      <div class="w-full lg:w-1/2 max-w-xl text-center lg:text-left reveal">
         <p class="text-orange-600 uppercase text-sm sm:text-base tracking-wide">
           Available for work
         </p>
         <h1
           class="text-4xl sm:text-5xl lg:text-6xl font-bold mt-4 leading-tight"
         >
-          Hi, I'm <span class="text-orange-600">Yashh</span>
+          Hi, I'm <span class="text-gradient">Yashh</span>
         </h1>
         <p
           class="text-gray-700 mt-6 leading-8 text-base sm:text-lg lg:text-xl max-w-lg mx-auto lg:mx-0"
@@ -144,25 +183,52 @@
         <div
           class="flex flex-col sm:flex-row gap-4 sm:gap-5 mt-10 justify-center lg:justify-start"
         >
-          <button
-            class="bg-black text-white px-8 py-4 rounded-full hover:bg-gray-800 shadow-xl/30 transition"
+          <a
+            href="https://github.com/yashh-ops"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary bg-black text-white px-8 py-4 rounded-full hover:bg-gray-800 shadow-xl/30 transition text-center"
           >
             View My Work
-          </button>
+          </a>
 
-          <button
-            class="border border-gray-300 px-8 py-4 rounded-full hover:bg-gray-100 shadow-xl/30 transition"
+          <a
+            href="mailto:yashhshelar.03@gmail.com?subject=Let's%20work%20together&body=Hi%20Yashh,%0D%0A%0D%0AI'd%20like%20to%20talk%20about..."
+            class="btn-secondary border border-gray-300 px-8 py-4 rounded-full hover:bg-gray-100 shadow-xl/30 transition text-center"
           >
             Get In Touch
-          </button>
+          </a>
+
+          <a
+            href="./assets/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary flex items-center justify-center gap-2 text-orange-600 px-8 py-4 rounded-full hover:bg-orange-50 shadow-xl/30 transition text-center"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"
+              />
+            </svg>
+            Get Resume
+          </a>
         </div>
       </div>
 
       <!-- Hero image -->
-      <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+      <div class="w-full lg:w-1/2 flex justify-center lg:justify-end reveal">
         <img
           src="./assets/profile.PNG"
-          class="w-64 h-80 sm:w-80 sm:h-96 lg:w-[380px] lg:h-[500px] object-cover rounded-3xl"
+          class="w-64 h-80 sm:w-80 sm:h-96 lg:w-[380px] lg:h-[500px] object-cover rounded-3xl shadow-2xl"
           alt="Yashh profile photo"
         />
       </div>
@@ -174,16 +240,18 @@
       class="max-w-7xl mx-auto py-16 sm:py-20 lg:py-24 px-6 sm:px-8 lg:px-16"
     >
       <p
-        class="uppercase text-orange-500 tracking-widest font-medium text-sm sm:text-base"
+        class="uppercase text-orange-500 tracking-widest font-medium text-sm sm:text-base reveal"
       >
         What I do
       </p>
-      <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold mt-2">Skills</h2>
+      <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold mt-2 reveal">
+        Skills
+      </h2>
       <div
         class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mt-10 sm:mt-16"
       >
         <div
-          class="bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-3xl transition-all duration-500 group cursor-pointer"
+          class="skill-card reveal bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-2xl transition-all duration-500 group cursor-pointer"
         >
           <h2 class="text-2xl sm:text-3xl font-bold mt-4 sm:mt-6">
             🎨 UI Design
@@ -197,7 +265,7 @@
           </p>
         </div>
         <div
-          class="bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-3xl transition-all duration-500 group cursor-pointer"
+          class="skill-card reveal bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-2xl transition-all duration-500 group cursor-pointer"
         >
           <h2 class="text-2xl sm:text-3xl font-bold mt-4 sm:mt-6">
             🌐 HTML & CSS
@@ -211,7 +279,7 @@
           </p>
         </div>
         <div
-          class="bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-3xl transition-all duration-500 group cursor-pointer"
+          class="skill-card reveal bg-white rounded-3xl p-8 sm:p-10 border border-gray-100 shadow-lg hover:bg-black hover:text-white hover:-translate-y-3 hover:shadow-2xl transition-all duration-500 group cursor-pointer"
         >
           <h2 class="text-2xl sm:text-3xl font-bold mt-4 sm:mt-6">
             💻 Tailwind CSS
@@ -233,7 +301,7 @@
       >
         <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <!-- Left Image -->
-          <div class="flex justify-center order-1">
+          <div class="flex justify-center order-1 reveal">
             <img
               src="./assets/profile.PNG"
               alt="Yash"
@@ -242,7 +310,7 @@
           </div>
 
           <!-- Right Side Content -->
-          <div class="order-2 text-center lg:text-left">
+          <div class="order-2 text-center lg:text-left reveal">
             <p
               class="uppercase tracking-[4px] text-orange-500 font-semibold text-sm"
             >
@@ -282,37 +350,37 @@
                 class="flex flex-wrap gap-3 sm:gap-4 justify-center lg:justify-start"
               >
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   HTML</span
                 >
 
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   CSS</span
                 >
 
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   Tailwind CSS</span
                 >
 
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   Git</span
                 >
 
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   GitHub</span
                 >
 
                 <span
-                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white transition text-sm sm:text-base"
+                  class="px-4 sm:px-5 py-2 rounded-full border border-gray-200 hover:bg-orange-500 hover:text-white hover:-translate-y-1 transition text-sm sm:text-base"
                 >
                   VS Code</span
                 >
@@ -328,7 +396,7 @@
         class="max-w-7xl mx-auto px-0 lg:px-16 py-20 sm:py-24 lg:py-28"
       >
         <div
-          class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-10 sm:mb-16"
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-10 sm:mb-16 reveal"
         >
           <div>
             <p
@@ -342,7 +410,12 @@
             </h2>
           </div>
 
-          <a href="#" class="font-semibold hover:text-orange-500 transition">
+          <a
+            href="https://github.com/yashh-ops"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold hover:text-orange-500 transition"
+          >
             All Projects →
           </a>
         </div>
@@ -350,13 +423,15 @@
         <div class="grid lg:grid-cols-2 gap-8 sm:gap-10">
           <!-- Project 1 -->
           <div
-            class="rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-lg hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+            class="project-card reveal rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-lg hover:-translate-y-3 hover:shadow-2xl transition duration-500"
           >
-            <img
-              src="./assets/pf1.PNG"
-              class="w-full h-56 sm:h-72 lg:h-80 object-cover"
-              alt="FitFusion project screenshot"
-            />
+            <div class="overflow-hidden">
+              <img
+                src="./assets/pf1.PNG"
+                class="w-full h-56 sm:h-72 lg:h-80 object-cover"
+                alt="FitFusion project screenshot"
+              />
+            </div>
 
             <div class="p-6 sm:p-8">
               <div class="flex flex-wrap gap-3">
@@ -393,13 +468,15 @@
 
           <!-- Project 2 -->
           <div
-            class="rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-lg hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+            class="project-card reveal rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-lg hover:-translate-y-3 hover:shadow-2xl transition duration-500"
           >
-            <img
-              src="./assets/pf2.PNG"
-              class="w-full h-56 sm:h-72 lg:h-80 object-cover"
-              alt="Personal Portfolio project screenshot"
-            />
+            <div class="overflow-hidden">
+              <img
+                src="./assets/pf2.PNG"
+                class="w-full h-56 sm:h-72 lg:h-80 object-cover"
+                alt="Personal Portfolio project screenshot"
+              />
+            </div>
 
             <div class="p-6 sm:p-8">
               <div class="flex flex-wrap gap-3">
@@ -447,7 +524,7 @@
     >
       <div
         id="contact"
-        class="relative overflow-hidden bg-white border border-gray-200 rounded-[35px] shadow-2xl p-6 sm:p-10 lg:p-16 grid lg:grid-cols-2 gap-10 lg:gap-16"
+        class="reveal relative overflow-hidden bg-white border border-gray-200 rounded-[35px] shadow-2xl p-6 sm:p-10 lg:p-16 grid lg:grid-cols-2 gap-10 lg:gap-16"
       >
         <!-- Orange Glow -->
         <div
@@ -483,65 +560,91 @@
           <!-- Contact Info -->
           <div class="mt-10 sm:mt-12 space-y-6">
             <!-- Email -->
-            <div class="flex items-center gap-4">
+            <a
+              href="mailto:yashhshelar.03@gmail.com"
+              class="flex items-center gap-4 group"
+            >
               <div
-                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl"
+                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl transition group-hover:bg-orange-500 group-hover:text-white group-hover:-translate-y-1"
               >
                 📧
               </div>
 
               <div class="min-w-0">
                 <p class="text-sm text-gray-500">Email</p>
-                <p class="text-gray-800 font-medium break-words">
+                <p
+                  class="text-gray-800 font-medium break-words group-hover:text-orange-600 transition"
+                >
                   yashhshelar.03@gmail.com
                 </p>
               </div>
-            </div>
+            </a>
 
             <!-- LinkedIn -->
-            <div class="flex items-center gap-4">
+            <a
+              href="https://www.linkedin.com/in/yash-shelar-b4bb973ba?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-4 group"
+            >
               <div
-                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl"
+                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl transition group-hover:bg-orange-500 group-hover:text-white group-hover:-translate-y-1"
               >
                 💼
               </div>
 
               <div class="min-w-0">
                 <p class="text-sm text-gray-500">LinkedIn</p>
-                <p class="text-gray-800 font-medium break-words">
-                  linkedin.com/in/yashh
+                <p
+                  class="text-gray-800 font-medium break-words group-hover:text-orange-600 transition"
+                >
+                  linkedin.com/in/yash-shelar
                 </p>
               </div>
-            </div>
+            </a>
 
             <!-- GitHub -->
-            <div class="flex items-center gap-4">
+            <a
+              href="https://github.com/yashh-ops"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-4 group"
+            >
               <div
-                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl"
+                class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl sm:text-2xl transition group-hover:bg-orange-500 group-hover:text-white group-hover:-translate-y-1"
               >
                 💻
               </div>
 
               <div class="min-w-0">
                 <p class="text-sm text-gray-500">GitHub</p>
-                <p class="text-gray-800 font-medium break-words">
+                <p
+                  class="text-gray-800 font-medium break-words group-hover:text-orange-600 transition"
+                >
                   github.com/yashh-ops
                 </p>
               </div>
-            </div>
+            </a>
           </div>
         </div>
 
         <!-- Right Side -->
         <div class="relative z-10">
-          <form class="space-y-5 sm:space-y-6">
+          <form
+            class="space-y-5 sm:space-y-6"
+            action="mailto:yashhshelar.03@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
             <div class="grid sm:grid-cols-2 gap-5">
               <div>
                 <label class="text-gray-700 font-medium">Name *</label>
 
                 <input
                   type="text"
+                  name="name"
                   placeholder="Your Name"
+                  required
                   class="w-full mt-2 bg-gray-50 border border-gray-200 rounded-xl px-5 py-4 text-gray-800 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition"
                 />
               </div>
@@ -551,7 +654,9 @@
 
                 <input
                   type="email"
+                  name="email"
                   placeholder="you@example.com"
+                  required
                   class="w-full mt-2 bg-gray-50 border border-gray-200 rounded-xl px-5 py-4 text-gray-800 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition"
                 />
               </div>
@@ -562,6 +667,7 @@
 
               <input
                 type="text"
+                name="subject"
                 placeholder="Project Inquiry"
                 class="w-full mt-2 bg-gray-50 border border-gray-200 rounded-xl px-5 py-4 text-gray-800 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition"
               />
@@ -571,15 +677,17 @@
               <label class="text-gray-700 font-medium">Message *</label>
 
               <textarea
+                name="message"
                 rows="6"
                 placeholder="Tell me about your project..."
+                required
                 class="w-full mt-2 bg-gray-50 border border-gray-200 rounded-xl px-5 py-4 text-gray-800 outline-none resize-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 sm:py-5 rounded-xl text-base sm:text-lg font-semibold shadow-lg hover:shadow-orange-300 transition duration-300"
+              class="btn-primary w-full bg-orange-500 hover:bg-orange-600 text-white py-4 sm:py-5 rounded-xl text-base sm:text-lg font-semibold shadow-lg hover:shadow-orange-300 transition duration-300"
             >
               Send Message →
             </button>
@@ -588,28 +696,68 @@
       </div>
     </section>
 
-    <script>
-      const menuBtn = document.getElementById("menuBtn");
-      const mobileMenu = document.getElementById("mobileMenu");
-      const iconOpen = document.getElementById("menuIconOpen");
-      const iconClose = document.getElementById("menuIconClose");
+    <!-- Floating contact bubble -->
+    <div id="fabWrap" class="fab-wrap">
+      <div class="fab-menu" role="menu">
+        <a
+          href="./assets/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab-item"
+          role="menuitem"
+        >
+          <span class="fab-icon">📄</span> Resume
+        </a>
+        <a
+          href="mailto:yashhshelar.03@gmail.com"
+          class="fab-item"
+          role="menuitem"
+        >
+          <span class="fab-icon">📧</span> Email
+        </a>
+        <a
+          href="https://github.com/yashh-ops"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab-item"
+          role="menuitem"
+        >
+          <span class="fab-icon">💻</span> GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/yash-shelar-b4bb973ba?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab-item"
+          role="menuitem"
+        >
+          <span class="fab-icon">💼</span> LinkedIn
+        </a>
+      </div>
 
-      menuBtn.addEventListener("click", () => {
-        const isOpen = !mobileMenu.classList.contains("hidden");
-        mobileMenu.classList.toggle("hidden");
-        iconOpen.classList.toggle("hidden");
-        iconClose.classList.toggle("hidden");
-        menuBtn.setAttribute("aria-expanded", String(!isOpen));
-      });
+      <button
+        id="fabBtn"
+        class="fab-btn"
+        aria-label="Open contact options"
+        aria-expanded="false"
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M12 5v14M5 12h14"
+          />
+        </svg>
+      </button>
+    </div>
 
-      // Close mobile menu when a link is tapped
-      mobileMenu.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-          mobileMenu.classList.add("hidden");
-          iconOpen.classList.remove("hidden");
-          iconClose.classList.add("hidden");
-        });
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>

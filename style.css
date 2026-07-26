@@ -1,0 +1,269 @@
+/* ===========================================================
+   Yashhops Portfolio — Stylesheet
+   Custom animations, gradient text, scrollbar, and effects
+   that Tailwind's utility classes don't cover.
+=========================================================== */
+
+/* ---------- Custom scrollbar ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fafafa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #fb923c, #ea580c);
+  border-radius: 999px;
+  border: 2px solid #fafafa;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #f97316, #c2410c);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #f97316 #fafafa;
+}
+
+/* ---------- Gradient text ---------- */
+.text-gradient {
+  background: linear-gradient(90deg, #f97316 0%, #fb923c 45%, #ea580c 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 6s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+}
+
+/* ---------- Page load fade/slide ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Floating decorative icons ---------- */
+.float-icon {
+  animation: floaty 5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.float-icon.delay-1 { animation-delay: 0.6s; }
+.float-icon.delay-2 { animation-delay: 1.2s; }
+.float-icon.delay-3 { animation-delay: 1.8s; }
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-16px) rotate(6deg); }
+}
+
+/* ---------- Card polish ---------- */
+.skill-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.skill-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, rgba(249, 115, 22, 0.18), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.skill-card:hover::before {
+  opacity: 1;
+}
+
+.project-card img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover img {
+  transform: scale(1.06);
+}
+
+/* ---------- Buttons: shared smooth transitions ---------- */
+.btn-primary,
+.btn-secondary {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary:active,
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* ---------- Floating Action Button (contact bubble) ---------- */
+.fab-wrap {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.fab-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px -5px rgba(234, 88, 12, 0.5), 0 8px 10px -6px rgba(234, 88, 12, 0.4);
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  border: none;
+}
+
+.fab-btn:hover {
+  box-shadow: 0 14px 30px -5px rgba(234, 88, 12, 0.6);
+}
+
+.fab-btn.is-open {
+  transform: rotate(135deg);
+}
+
+.fab-btn svg {
+  transition: transform 0.3s ease;
+}
+
+/* pulse ring to draw attention */
+.fab-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.55);
+  animation: pulse-ring 2.6s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.45); }
+  70% { box-shadow: 0 0 0 16px rgba(249, 115, 22, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+}
+
+.fab-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: flex-end;
+}
+
+.fab-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: white;
+  border: 1px solid #f1f1f1;
+  padding: 0.55rem 0.9rem 0.55rem 0.7rem;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px -6px rgba(0,0,0,0.15);
+  text-decoration: none;
+  color: #1f1f1f;
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(12px) scale(0.9);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease;
+}
+
+.fab-item .fab-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #fff7ed;
+  color: #ea580c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.fab-item:hover {
+  background: #f97316;
+  color: white;
+}
+
+.fab-item:hover .fab-icon {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.fab-wrap.is-open .fab-item {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.fab-wrap.is-open .fab-item:nth-child(1) { transition-delay: 0.05s; }
+.fab-wrap.is-open .fab-item:nth-child(2) { transition-delay: 0.1s; }
+.fab-wrap.is-open .fab-item:nth-child(3) { transition-delay: 0.15s; }
+
+/* ---------- Responsive spacing helpers ---------- */
+@media (max-width: 640px) {
+  .fab-wrap {
+    right: 1rem;
+    bottom: 1rem;
+  }
+  .fab-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Focus visibility ---------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #ea580c;
+  outline-offset: 2px;
+}
